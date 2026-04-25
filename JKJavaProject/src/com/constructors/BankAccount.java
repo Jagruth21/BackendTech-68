@@ -25,8 +25,7 @@ public class BankAccount {
 		Display();
 		}
 
-	BankAccount(long Accno, String CustName, double Amount) {
-		
+	BankAccount(long Accno, String CustName, double Amount) {	
 		this(1234567890,"KISHORE");
 		System.out.println("***** THREE ARGS CONSTRUCTOR:******");
 		this.Accno = Accno;
@@ -36,7 +35,7 @@ public class BankAccount {
 	}
 	
 	public static void main(String[] args) {
-		BankAccount B1 = new BankAccount(1234567890,"kishore",2000000);
+		BankAccount B1 = new BankAccount(1234567890,"kishore");
 	
 	}
 

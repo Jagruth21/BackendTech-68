@@ -20,12 +20,13 @@ public class Account1 {
 		System.out.println("AMOUNT: " + Amount);
 
 		Scanner sc = new Scanner(System.in);
-
+		System.out.println("ENTER WITHDRAW AMOUNT: ");
 		withdraw = sc.nextInt();
 		System.out.println("Withdraw_Amount: " + withdraw);
 		balance_amt = (Amount - withdraw);
 		System.out.println("BALANCE AFTER WITHDRAW: " + balance_amt);
 
+		System.out.println("ENTER DEPOSIT AMOUNT: ");
 		deposit = sc.nextInt();
 		System.out.println("Depposit_Amount: " + deposit);
 		balance_amt = (balance_amt + deposit); //
@@ -42,7 +43,7 @@ public class Account1 {
 		if (withdraw > balance_amt) {
 
 			System.out.println("InSufficiet Funds");
-			System.out.println("Balance Amount In Acoount: " + balance_amt);
+			System.out.println("Balance Amount In Account: " + balance_amt);
 		} else {
 
 			balance_amt = balance_amt - withdraw;
